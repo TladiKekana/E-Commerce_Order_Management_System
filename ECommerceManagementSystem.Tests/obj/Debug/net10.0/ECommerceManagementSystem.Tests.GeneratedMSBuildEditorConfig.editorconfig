@@ -1,4 +1,6 @@
 is_global = true
+build_property.MSBuildProjectFullPath = C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\ECommerceManagementSystem.Tests.csproj
+build_property.XunitTestProjectAOT = false
 build_property.TargetFramework = net10.0
 build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v10.0

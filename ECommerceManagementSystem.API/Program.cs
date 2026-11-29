@@ -118,3 +118,5 @@ namespace ECommerceManagementSystem.API
         }
     }
 }
+
+public partial class Program { }

@@ -1,0 +1,21 @@
+2026-11-29T02:33:48.0906927+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.2+933377f07ac4bded77e820b0beef7d27e805cd89
+2026-11-29T02:33:48.0911722+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-11-29T02:33:48.0921860+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-11-29T02:33:48.0921916+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 02:33:48.063
+2026-11-29T02:33:48.0922699+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 44428
+2026-11-29T02:33:48.0922955+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.12
+2026-11-29T02:33:48.0923164+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.12\System.Private.CoreLib.dll
+2026-11-29T02:33:48.0923261+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-11-29T02:33:48.0923972+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\ECommerceManagementSystem.Tests.dll
+2026-11-29T02:33:48.0924212+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\TestResults --client-port 57768'
+2026-11-29T02:33:48.0931104+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-11-29T02:33:48.1388771+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-11-29T02:33:48.1485985+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-11-29T02:33:48.4195000+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '4.0.3' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-11-29T02:33:48.4372880+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v4.0.3+384aa7f0b4 (64-bit .NET 10.0.12)
+2026-11-29T02:33:48.5153993+00:00 xUnit.net INFORMATION   Discovering: ECommerceManagementSystem.Tests
+2026-11-29T02:33:48.5640860+00:00 xUnit.net INFORMATION   Discovered:  ECommerceManagementSystem.Tests
+2026-11-29T02:33:48.5818398+00:00 xUnit.net INFORMATION   Starting:    ECommerceManagementSystem.Tests
+2026-11-29T02:33:48.8460112+00:00 xUnit.net INFORMATION   Finished:    ECommerceManagementSystem.Tests (ID = '6b9c36164bae7f3fddc59f8af858d738d301bc341ebd3f448de912ccf29e228e')
+2026-11-29T02:33:48.8509321+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-11-29T02:33:48.8555542+00:00 xUnit.net INFORMATION    ECommerceManagementSystem.Tests  Total: 1, Errors: 0, Failed: 0, Skipped: 0, Not Run: 0, Time: 0.268s

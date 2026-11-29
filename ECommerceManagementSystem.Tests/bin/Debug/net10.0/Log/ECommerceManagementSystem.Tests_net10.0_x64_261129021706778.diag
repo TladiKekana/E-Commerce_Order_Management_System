@@ -1,0 +1,57 @@
+2026-11-29T02:17:06.7879073+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.2+933377f07ac4bded77e820b0beef7d27e805cd89
+2026-11-29T02:17:06.7882959+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-11-29T02:17:06.7892021+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-11-29T02:17:06.7892043+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 02:17:06.762
+2026-11-29T02:17:06.7892646+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 40144
+2026-11-29T02:17:06.7892844+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.12
+2026-11-29T02:17:06.7892964+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.12\System.Private.CoreLib.dll
+2026-11-29T02:17:06.7893397+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-11-29T02:17:06.7894014+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\ECommerceManagementSystem.Tests.dll
+2026-11-29T02:17:06.7894148+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\TestResults --client-port 56235'
+2026-11-29T02:17:06.7900703+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-11-29T02:17:06.8316037+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-11-29T02:17:06.8407574+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-11-29T02:17:07.1184900+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '4.0.3' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-11-29T02:17:07.1284379+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v4.0.3+384aa7f0b4 (64-bit .NET 10.0.12)
+2026-11-29T02:17:07.1986882+00:00 xUnit.net INFORMATION   Discovering: ECommerceManagementSystem.Tests
+2026-11-29T02:17:07.2391603+00:00 xUnit.net INFORMATION   Discovered:  ECommerceManagementSystem.Tests
+2026-11-29T02:17:07.2561947+00:00 xUnit.net INFORMATION   Starting:    ECommerceManagementSystem.Tests
+2026-11-29T02:17:07.5579974+00:00 xUnit.net ERROR     ECommerceManagementSystem.Tests.UnitTests.ProductControllerTests.Get_ExistingId_ReturnsOkWithProductDto [FAIL]
+2026-11-29T02:17:07.5584241+00:00 xUnit.net INFORMATION       System.ArgumentException : Can not instantiate proxy of class: ECommerceManagementSystem.Infrastructure.Data.DataContext.
+2026-11-29T02:17:07.5584307+00:00 xUnit.net INFORMATION       Could not find a parameterless constructor. (Parameter 'constructorArguments')
+2026-11-29T02:17:07.5584314+00:00 xUnit.net INFORMATION       ---- System.MissingMethodException : Constructor on type 'Castle.Proxies.DataContextProxy' not found.
+2026-11-29T02:17:07.5588209+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-11-29T02:17:07.5595171+00:00 xUnit.net INFORMATION            at Castle.DynamicProxy.ProxyGenerator.CreateClassProxyInstance(Type proxyType, List`1 proxyArguments, Type classToProxy, Object[] constructorArguments)
+2026-11-29T02:17:07.5595315+00:00 xUnit.net INFORMATION            at Castle.DynamicProxy.ProxyGenerator.CreateClassProxy(Type classToProxy, Type[] additionalInterfacesToProxy, ProxyGenerationOptions options, Object[] constructorArguments, IInterceptor[] interceptors)
+2026-11-29T02:17:07.5595472+00:00 xUnit.net INFORMATION         /_/src/Moq/Interception/CastleProxyFactory.cs(70,0): at Moq.CastleProxyFactory.CreateProxy(Type mockType, IInterceptor interceptor, Type[] interfaces, Object[] arguments)
+2026-11-29T02:17:07.5595518+00:00 xUnit.net INFORMATION         /_/src/Moq/Mock`1.cs(311,0): at Moq.Mock`1.InitializeInstance()
+2026-11-29T02:17:07.5595553+00:00 xUnit.net INFORMATION         /_/src/Moq/Mock`1.cs(325,0): at Moq.Mock`1.OnGetObject()
+2026-11-29T02:17:07.5595584+00:00 xUnit.net INFORMATION         /_/src/Moq/Mock.cs(181,0): at Moq.Mock.get_Object()
+2026-11-29T02:17:07.5595617+00:00 xUnit.net INFORMATION         /_/src/Moq/Mock`1.cs(280,0): at Moq.Mock`1.get_Object()
+2026-11-29T02:17:07.5595738+00:00 xUnit.net INFORMATION         C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\UnitTests\ProductControllerTests.cs(31,0): at ECommerceManagementSystem.Tests.UnitTests.ProductControllerTests..ctor()
+2026-11-29T02:17:07.5595781+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Constructor(Object obj, IntPtr* args)
+2026-11-29T02:17:07.5595898+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-11-29T02:17:07.5595907+00:00 xUnit.net INFORMATION         ----- Inner Stack Trace -----
+2026-11-29T02:17:07.5595956+00:00 xUnit.net INFORMATION            at System.RuntimeType.CreateInstanceImpl(BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture)
+2026-11-29T02:17:07.5596017+00:00 xUnit.net INFORMATION            at Castle.DynamicProxy.ProxyGenerator.CreateClassProxyInstance(Type proxyType, List`1 proxyArguments, Type classToProxy, Object[] constructorArguments)
+2026-11-29T02:17:07.5656864+00:00 xUnit.net ERROR     ECommerceManagementSystem.Tests.UnitTests.ProductControllerTests.Get_NonExistingId_ReturnsNotFound [FAIL]
+2026-11-29T02:17:07.5657098+00:00 xUnit.net INFORMATION       System.ArgumentException : Can not instantiate proxy of class: ECommerceManagementSystem.Infrastructure.Data.DataContext.
+2026-11-29T02:17:07.5657110+00:00 xUnit.net INFORMATION       Could not find a parameterless constructor. (Parameter 'constructorArguments')
+2026-11-29T02:17:07.5657116+00:00 xUnit.net INFORMATION       ---- System.MissingMethodException : Constructor on type 'Castle.Proxies.DataContextProxy' not found.
+2026-11-29T02:17:07.5657418+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-11-29T02:17:07.5657605+00:00 xUnit.net INFORMATION            at Castle.DynamicProxy.ProxyGenerator.CreateClassProxyInstance(Type proxyType, List`1 proxyArguments, Type classToProxy, Object[] constructorArguments)
+2026-11-29T02:17:07.5657871+00:00 xUnit.net INFORMATION            at Castle.DynamicProxy.ProxyGenerator.CreateClassProxy(Type classToProxy, Type[] additionalInterfacesToProxy, ProxyGenerationOptions options, Object[] constructorArguments, IInterceptor[] interceptors)
+2026-11-29T02:17:07.5658082+00:00 xUnit.net INFORMATION         /_/src/Moq/Interception/CastleProxyFactory.cs(70,0): at Moq.CastleProxyFactory.CreateProxy(Type mockType, IInterceptor interceptor, Type[] interfaces, Object[] arguments)
+2026-11-29T02:17:07.5658176+00:00 xUnit.net INFORMATION         /_/src/Moq/Mock`1.cs(311,0): at Moq.Mock`1.InitializeInstance()
+2026-11-29T02:17:07.5658269+00:00 xUnit.net INFORMATION         /_/src/Moq/Mock`1.cs(325,0): at Moq.Mock`1.OnGetObject()
+2026-11-29T02:17:07.5658370+00:00 xUnit.net INFORMATION         /_/src/Moq/Mock.cs(181,0): at Moq.Mock.get_Object()
+2026-11-29T02:17:07.5658495+00:00 xUnit.net INFORMATION         /_/src/Moq/Mock`1.cs(280,0): at Moq.Mock`1.get_Object()
+2026-11-29T02:17:07.5658717+00:00 xUnit.net INFORMATION         C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\UnitTests\ProductControllerTests.cs(31,0): at ECommerceManagementSystem.Tests.UnitTests.ProductControllerTests..ctor()
+2026-11-29T02:17:07.5658818+00:00 xUnit.net INFORMATION            at InvokeStub_ProductControllerTests..ctor(Object, Object, IntPtr*)
+2026-11-29T02:17:07.5658903+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-11-29T02:17:07.5658914+00:00 xUnit.net INFORMATION         ----- Inner Stack Trace -----
+2026-11-29T02:17:07.5659049+00:00 xUnit.net INFORMATION            at System.RuntimeType.CreateInstanceImpl(BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture)
+2026-11-29T02:17:07.5659169+00:00 xUnit.net INFORMATION            at Castle.DynamicProxy.ProxyGenerator.CreateClassProxyInstance(Type proxyType, List`1 proxyArguments, Type classToProxy, Object[] constructorArguments)
+2026-11-29T02:17:07.5790206+00:00 xUnit.net INFORMATION   Finished:    ECommerceManagementSystem.Tests (ID = '6b9c36164bae7f3fddc59f8af858d738d301bc341ebd3f448de912ccf29e228e')
+2026-11-29T02:17:07.5845063+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-11-29T02:17:07.5892646+00:00 xUnit.net INFORMATION    ECommerceManagementSystem.Tests  Total: 2, Errors: 0, Failed: 2, Skipped: 0, Not Run: 0, Time: 0.325s
