@@ -1,0 +1,28 @@
+2026-12-01T12:08:20.2857911+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.2+933377f07ac4bded77e820b0beef7d27e805cd89
+2026-12-01T12:08:20.2862158+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-12-01T12:08:20.2869548+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-12-01T12:08:20.2869571+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 12:08:20.261
+2026-12-01T12:08:20.2870236+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 19840
+2026-12-01T12:08:20.2870552+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.12
+2026-12-01T12:08:20.2870681+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.12\System.Private.CoreLib.dll
+2026-12-01T12:08:20.2870769+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-12-01T12:08:20.2871429+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\ECommerceManagementSystem.Tests.dll
+2026-12-01T12:08:20.2871575+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\TestResults --client-port 63448'
+2026-12-01T12:08:20.2878108+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-12-01T12:08:20.3320738+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-12-01T12:08:20.3414391+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-12-01T12:08:20.6144986+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '4.0.3' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-12-01T12:08:20.6254559+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v4.0.3+384aa7f0b4 (64-bit .NET 10.0.12)
+2026-12-01T12:08:20.7023212+00:00 xUnit.net INFORMATION   Discovering: ECommerceManagementSystem.Tests
+2026-12-01T12:08:20.7473156+00:00 xUnit.net INFORMATION   Discovered:  ECommerceManagementSystem.Tests
+2026-12-01T12:08:20.7686323+00:00 xUnit.net INFORMATION   Starting:    ECommerceManagementSystem.Tests
+2026-12-01T12:08:21.0998023+00:00 xUnit.net ERROR     ECommerceManagementSystem.Tests.UnitTests.CategoryControllerTests.Get_ExistingId_ReturnsOkWithCategoryDto [FAIL]
+2026-12-01T12:08:21.1003547+00:00 xUnit.net INFORMATION       Assert.IsType() Failure: Value is not the exact type
+2026-12-01T12:08:21.1003626+00:00 xUnit.net INFORMATION       Expected: typeof(Microsoft.AspNetCore.Mvc.OkObjectResult)
+2026-12-01T12:08:21.1003633+00:00 xUnit.net INFORMATION       Actual:   typeof(Microsoft.AspNetCore.Mvc.NotFoundResult)
+2026-12-01T12:08:21.1007223+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-12-01T12:08:21.1014462+00:00 xUnit.net INFORMATION         C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\UnitTests\CategoryControllerTests.cs(48,0): at ECommerceManagementSystem.Tests.UnitTests.CategoryControllerTests.Get_ExistingId_ReturnsOkWithCategoryDto()
+2026-12-01T12:08:21.1014549+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-12-01T12:08:21.1190078+00:00 xUnit.net INFORMATION   Finished:    ECommerceManagementSystem.Tests (ID = '6b9c36164bae7f3fddc59f8af858d738d301bc341ebd3f448de912ccf29e228e')
+2026-12-01T12:08:21.1249725+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-12-01T12:08:21.1298771+00:00 xUnit.net INFORMATION    ECommerceManagementSystem.Tests  Total: 1, Errors: 0, Failed: 1, Skipped: 0, Not Run: 0, Time: 0.353s

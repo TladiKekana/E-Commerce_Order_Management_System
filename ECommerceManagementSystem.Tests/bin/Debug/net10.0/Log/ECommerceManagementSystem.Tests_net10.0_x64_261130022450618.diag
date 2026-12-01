@@ -1,0 +1,62 @@
+2026-11-30T02:24:50.6305720+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.2+933377f07ac4bded77e820b0beef7d27e805cd89
+2026-11-30T02:24:50.6313424+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-11-30T02:24:50.6328090+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-11-30T02:24:50.6328159+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 02:24:50.599
+2026-11-30T02:24:50.6329351+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 15436
+2026-11-30T02:24:50.6329705+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.12
+2026-11-30T02:24:50.6330021+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.12\System.Private.CoreLib.dll
+2026-11-30T02:24:50.6330197+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-11-30T02:24:50.6331000+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\ECommerceManagementSystem.Tests.dll
+2026-11-30T02:24:50.6331986+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\TestResults --client-port 61773'
+2026-11-30T02:24:50.6341118+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-11-30T02:24:50.6898440+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-11-30T02:24:50.7051811+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-11-30T02:24:51.0567206+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '4.0.3' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-11-30T02:24:51.0687409+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v4.0.3+384aa7f0b4 (64-bit .NET 10.0.12)
+2026-11-30T02:24:51.1435795+00:00 xUnit.net INFORMATION   Discovering: ECommerceManagementSystem.Tests
+2026-11-30T02:24:51.2011648+00:00 xUnit.net INFORMATION   Discovered:  ECommerceManagementSystem.Tests
+2026-11-30T02:24:51.2755834+00:00 xUnit.net INFORMATION   Starting:    ECommerceManagementSystem.Tests
+2026-11-30T02:25:01.9516406+00:00 xUnit.net ERROR     ECommerceManagementSystem.Tests.IntegrationTests.ProductApiTests.PostAndGetProduct_PersistInSqlServer [FAIL]
+2026-11-30T02:25:01.9526793+00:00 xUnit.net INFORMATION       Class fixture type 'ECommerceManagementSystem.Tests.IntegrationTests.ApiFactory' threw in its constructor
+2026-11-30T02:25:01.9526954+00:00 xUnit.net INFORMATION       ---- DotNet.Testcontainers.Builders.DockerUnavailableException : Docker is either not running or misconfigured. Please ensure that Docker is running and that the endpoint is properly configured.
+2026-11-30T02:25:01.9526982+00:00 xUnit.net INFORMATION       You can customize your configuration using either the environment variables or the ~/.testcontainers.properties file.
+2026-11-30T02:25:01.9527011+00:00 xUnit.net INFORMATION       For more information, visit: https://dotnet.testcontainers.org/custom_configuration/.
+2026-11-30T02:25:01.9527032+00:00 xUnit.net INFORMATION         Details: 
+2026-11-30T02:25:01.9527048+00:00 xUnit.net INFORMATION           Failed to connect to Docker endpoint at 'npipe://./pipe/docker_engine'.
+2026-11-30T02:25:01.9527133+00:00 xUnit.net INFORMATION       -------- System.AggregateException : One or more errors occurred. (Failed to connect to Docker endpoint at 'npipe://./pipe/docker_engine'.)
+2026-11-30T02:25:01.9527151+00:00 xUnit.net INFORMATION       ------------ DotNet.Testcontainers.Builders.DockerUnavailableException : Failed to connect to Docker endpoint at 'npipe://./pipe/docker_engine'.
+2026-11-30T02:25:01.9527185+00:00 xUnit.net INFORMATION       ---------------- System.TimeoutException : The operation has timed out.
+2026-11-30T02:25:01.9535431+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-11-30T02:25:01.9557258+00:00 xUnit.net INFORMATION         
+2026-11-30T02:25:01.9557470+00:00 xUnit.net INFORMATION         ----- Inner Stack Trace -----
+2026-11-30T02:25:01.9557768+00:00 xUnit.net INFORMATION         /_/src/Testcontainers/Guard.Null.cs(62,0): at DotNet.Testcontainers.Guard.ThrowIf[TType](ArgumentInfo`1& argument, Func`2 condition, Func`2 ifClause)
+2026-11-30T02:25:01.9558314+00:00 xUnit.net INFORMATION         /_/src/Testcontainers/Builders/AbstractBuilder`4.cs(153,0): at DotNet.Testcontainers.Builders.AbstractBuilder`4.Validate()
+2026-11-30T02:25:01.9558708+00:00 xUnit.net INFORMATION         /_/src/Testcontainers/Builders/ContainerBuilder`3.cs(529,0): at DotNet.Testcontainers.Builders.ContainerBuilder`3.Validate()
+2026-11-30T02:25:01.9559102+00:00 xUnit.net INFORMATION         /_/src/Testcontainers.MsSql/MsSqlBuilder.cs(129,0): at Testcontainers.MsSql.MsSqlBuilder.Validate()
+2026-11-30T02:25:01.9559397+00:00 xUnit.net INFORMATION         /_/src/Testcontainers.MsSql/MsSqlBuilder.cs(108,0): at Testcontainers.MsSql.MsSqlBuilder.Build()
+2026-11-30T02:25:01.9559856+00:00 xUnit.net INFORMATION         C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\IntegrationTests\ApiFactory.cs(17,0): at ECommerceManagementSystem.Tests.IntegrationTests.ApiFactory..ctor()
+2026-11-30T02:25:01.9560101+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Constructor(Object obj, IntPtr* args)
+2026-11-30T02:25:01.9560339+00:00 xUnit.net INFORMATION            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+2026-11-30T02:25:01.9560540+00:00 xUnit.net INFORMATION         ----- Inner Stack Trace -----
+2026-11-30T02:25:01.9560587+00:00 xUnit.net INFORMATION         
+2026-11-30T02:25:01.9560680+00:00 xUnit.net INFORMATION         ----- Inner Stack Trace -----
+2026-11-30T02:25:01.9560709+00:00 xUnit.net INFORMATION         
+2026-11-30T02:25:01.9560752+00:00 xUnit.net INFORMATION         ----- Inner Stack Trace -----
+2026-11-30T02:25:01.9560944+00:00 xUnit.net INFORMATION            at System.IO.Pipes.NamedPipeClientStream.ConnectInternal(Int32 timeout, CancellationToken cancellationToken, Int32 startTime)
+2026-11-30T02:25:01.9561174+00:00 xUnit.net INFORMATION            at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+2026-11-30T02:25:01.9561225+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-11-30T02:25:01.9561552+00:00 xUnit.net INFORMATION            at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+2026-11-30T02:25:01.9561756+00:00 xUnit.net INFORMATION            at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+2026-11-30T02:25:01.9561856+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-11-30T02:25:01.9562259+00:00 xUnit.net INFORMATION         /_/src/Docker.DotNet.NPipe/DockerHandlerFactory.cs(58,0): at Docker.DotNet.NPipe.DockerHandlerFactory.<>c__DisplayClass5_0.<<CreateHandler>b__0>d.MoveNext()
+2026-11-30T02:25:01.9562368+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-11-30T02:25:01.9562605+00:00 xUnit.net INFORMATION         /_/src/Microsoft.Net.Http.Client/ManagedHandler.cs(158,0): at Microsoft.Net.Http.Client.ManagedHandler.ProcessRequestAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-30T02:25:01.9562801+00:00 xUnit.net INFORMATION         /_/src/Microsoft.Net.Http.Client/ManagedHandler.cs(75,0): at Microsoft.Net.Http.Client.ManagedHandler.SendAsync(HttpRequestMessage httpRequestMessage, CancellationToken cancellationToken)
+2026-11-30T02:25:01.9563315+00:00 xUnit.net INFORMATION            at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-30T02:25:01.9563793+00:00 xUnit.net INFORMATION         /_/src/Docker.DotNet/DockerClient.cs(393,0): at Docker.DotNet.DockerClient.PrivateMakeRequestAsync(TimeSpan timeout, HttpCompletionOption completionOption, HttpMethod method, String path, IQueryString queryString, IDictionary`2 headers, IRequestContent data, CancellationToken cancellationToken)
+2026-11-30T02:25:01.9563968+00:00 xUnit.net INFORMATION         /_/src/Docker.DotNet/DockerClient.cs(173,0): at Docker.DotNet.DockerClient.MakeRequestAsync[T](IEnumerable`1 errorHandlers, HttpMethod method, String path, IQueryString queryString, IRequestContent body, IDictionary`2 headers, TimeSpan timeout, CancellationToken cancellationToken)
+2026-11-30T02:25:01.9564113+00:00 xUnit.net INFORMATION         /_/src/Docker.DotNet/Endpoints/SystemOperations.cs(33,0): at Docker.DotNet.SystemOperations.PingAsync(CancellationToken cancellationToken)
+2026-11-30T02:25:01.9564430+00:00 xUnit.net INFORMATION         /_/src/Testcontainers/Builders/DockerEndpointAuthenticationProvider.cs(46,0): at DotNet.Testcontainers.Builders.DockerEndpointAuthenticationProvider.<>c__DisplayClass5_0.<<IsAvailable>b__0>d.MoveNext()
+2026-11-30T02:25:01.9664362+00:00 xUnit.net INFORMATION   Finished:    ECommerceManagementSystem.Tests (ID = '6b9c36164bae7f3fddc59f8af858d738d301bc341ebd3f448de912ccf29e228e')
+2026-11-30T02:25:01.9725811+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-11-30T02:25:01.9812312+00:00 xUnit.net INFORMATION    ECommerceManagementSystem.Tests  Total: 1, Errors: 0, Failed: 1, Skipped: 0, Not Run: 0, Time: 10.695s

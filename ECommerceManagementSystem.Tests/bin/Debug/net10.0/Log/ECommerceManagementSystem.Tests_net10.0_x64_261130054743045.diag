@@ -1,0 +1,26 @@
+2026-11-30T05:47:43.0558010+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.2+933377f07ac4bded77e820b0beef7d27e805cd89
+2026-11-30T05:47:43.0562592+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-11-30T05:47:43.0573950+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-11-30T05:47:43.0573999+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 05:47:43.029
+2026-11-30T05:47:43.0575019+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 19304
+2026-11-30T05:47:43.0575378+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.12
+2026-11-30T05:47:43.0575583+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.12\System.Private.CoreLib.dll
+2026-11-30T05:47:43.0575711+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-11-30T05:47:43.0576651+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\ECommerceManagementSystem.Tests.dll
+2026-11-30T05:47:43.0576885+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\TestResults --client-port 58167'
+2026-11-30T05:47:43.0585696+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-11-30T05:47:43.1104080+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-11-30T05:47:43.1212600+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-11-30T05:47:43.3970088+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '4.0.3' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-11-30T05:47:43.4073666+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v4.0.3+384aa7f0b4 (64-bit .NET 10.0.12)
+2026-11-30T05:47:43.4620240+00:00 xUnit.net INFORMATION   Discovering: ECommerceManagementSystem.Tests
+2026-11-30T05:47:43.5087193+00:00 xUnit.net INFORMATION   Discovered:  ECommerceManagementSystem.Tests
+2026-11-30T05:47:43.5253345+00:00 xUnit.net INFORMATION   Starting:    ECommerceManagementSystem.Tests
+2026-11-30T05:48:14.4230536+00:00 xUnit.net ERROR     ECommerceManagementSystem.Tests.IntegrationTests.ProductApiTests.PostAndGetProduct_PersistInSqlServer [FAIL]
+2026-11-30T05:48:14.4235201+00:00 xUnit.net INFORMATION       System.Exception : API returned MethodNotAllowed: 
+2026-11-30T05:48:14.4239986+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-11-30T05:48:14.4247007+00:00 xUnit.net INFORMATION         C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\IntegrationTests\ProductApiTests.cs(40,0): at ECommerceManagementSystem.Tests.IntegrationTests.ProductApiTests.PostAndGetProduct_PersistInSqlServer()
+2026-11-30T05:48:14.4247292+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-11-30T05:48:14.4389163+00:00 xUnit.net INFORMATION   Finished:    ECommerceManagementSystem.Tests (ID = '6b9c36164bae7f3fddc59f8af858d738d301bc341ebd3f448de912ccf29e228e')
+2026-11-30T05:48:14.4437988+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-11-30T05:48:14.4486990+00:00 xUnit.net INFORMATION    ECommerceManagementSystem.Tests  Total: 3, Errors: 0, Failed: 1, Skipped: 0, Not Run: 0, Time: 30.916s

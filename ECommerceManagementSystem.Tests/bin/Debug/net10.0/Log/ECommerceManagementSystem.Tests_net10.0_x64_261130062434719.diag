@@ -1,0 +1,77 @@
+2026-11-30T06:24:34.7302497+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.2+933377f07ac4bded77e820b0beef7d27e805cd89
+2026-11-30T06:24:34.7307089+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-11-30T06:24:34.7316246+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-11-30T06:24:34.7316274+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 06:24:34.701
+2026-11-30T06:24:34.7317045+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 27580
+2026-11-30T06:24:34.7317308+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.12
+2026-11-30T06:24:34.7317472+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.12\System.Private.CoreLib.dll
+2026-11-30T06:24:34.7317565+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-11-30T06:24:34.7318323+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\ECommerceManagementSystem.Tests.dll
+2026-11-30T06:24:34.7318565+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\bin\Debug\net10.0\Log --results-directory C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\TestResults --client-port 61110'
+2026-11-30T06:24:34.7326587+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-11-30T06:24:34.7876079+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-11-30T06:24:34.8000173+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-11-30T06:24:35.1260976+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '4.0.3' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-11-30T06:24:35.1383846+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v4.0.3+384aa7f0b4 (64-bit .NET 10.0.12)
+2026-11-30T06:24:35.2008625+00:00 xUnit.net INFORMATION   Discovering: ECommerceManagementSystem.Tests
+2026-11-30T06:24:35.2526124+00:00 xUnit.net INFORMATION   Discovered:  ECommerceManagementSystem.Tests
+2026-11-30T06:24:35.2750983+00:00 xUnit.net INFORMATION   Starting:    ECommerceManagementSystem.Tests
+2026-11-30T06:25:06.3033155+00:00 xUnit.net ERROR     ECommerceManagementSystem.Tests.IntegrationTests.ProductApiTests.PostAndGetProduct_PersistInSqlServer [FAIL]
+2026-11-30T06:25:06.3043316+00:00 xUnit.net INFORMATION       System.Exception : API failed with InternalServerError: Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+2026-11-30T06:25:06.3043405+00:00 xUnit.net INFORMATION        ---> Microsoft.Data.SqlClient.SqlException (0x80131904): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Products_Categories_Category_Id". The conflict occurred in database "master", table "dbo.Categories", column 'Category_Id'.
+2026-11-30T06:25:06.3043423+00:00 xUnit.net INFORMATION          at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+2026-11-30T06:25:06.3043442+00:00 xUnit.net INFORMATION          at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+2026-11-30T06:25:06.3043447+00:00 xUnit.net INFORMATION          at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+2026-11-30T06:25:06.3043452+00:00 xUnit.net INFORMATION          at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+2026-11-30T06:25:06.3043639+00:00 xUnit.net INFORMATION          at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+2026-11-30T06:25:06.3043646+00:00 xUnit.net INFORMATION          at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+2026-11-30T06:25:06.3043665+00:00 xUnit.net INFORMATION          at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+2026-11-30T06:25:06.3043671+00:00 xUnit.net INFORMATION          at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+2026-11-30T06:25:06.3043692+00:00 xUnit.net INFORMATION       --- End of stack trace from previous location ---
+2026-11-30T06:25:06.3043698+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043703+00:00 xUnit.net INFORMATION       ClientConnectionId:722863e6-dabd-4675-b0a6-36173f4cd19c
+2026-11-30T06:25:06.3043801+00:00 xUnit.net INFORMATION       Error Number:547,State:0,Class:16
+2026-11-30T06:25:06.3043817+00:00 xUnit.net INFORMATION          --- End of inner exception stack trace ---
+2026-11-30T06:25:06.3043824+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043830+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043836+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043841+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043850+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043862+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043867+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043873+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043879+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043889+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043898+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043912+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043926+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3043976+00:00 xUnit.net INFORMATION          at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-11-30T06:25:06.3044027+00:00 xUnit.net INFORMATION          at ECommerceManagementSystem.Infrastructure.Repositories.Implementations.ProductRepository.AddProductAsync(Product product) in C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Infrastructure\Repositories\Implementations\ProductRepository.cs:line 23
+2026-11-30T06:25:06.3044037+00:00 xUnit.net INFORMATION          at ECommerceManagementSystem.Infrastructure.Services.Implementations.ProductService.AddProductAsync(Product product) in C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Infrastructure\Services\Implementations\ProductService.cs:line 23
+2026-11-30T06:25:06.3044045+00:00 xUnit.net INFORMATION          at ECommerceManagementSystem.API.Controllers.ProductController.AddProduct(AddProductRequestDto product) in C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.API\Controllers\ProductController.cs:line 74
+2026-11-30T06:25:06.3044061+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-30T06:25:06.3044067+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+2026-11-30T06:25:06.3044152+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-30T06:25:06.3044160+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-30T06:25:06.3044166+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-30T06:25:06.3044174+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-30T06:25:06.3044180+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-30T06:25:06.3044187+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-30T06:25:06.3044193+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-30T06:25:06.3044199+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+2026-11-30T06:25:06.3044204+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+2026-11-30T06:25:06.3044209+00:00 xUnit.net INFORMATION          at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-11-30T06:25:06.3044220+00:00 xUnit.net INFORMATION       
+2026-11-30T06:25:06.3044228+00:00 xUnit.net INFORMATION       HEADERS
+2026-11-30T06:25:06.3044236+00:00 xUnit.net INFORMATION       =======
+2026-11-30T06:25:06.3044246+00:00 xUnit.net INFORMATION       Content-Type: application/json; charset=utf-8
+2026-11-30T06:25:06.3044254+00:00 xUnit.net INFORMATION       Content-Length: 143
+2026-11-30T06:25:06.3044264+00:00 xUnit.net INFORMATION       Authorization: Bearer dlfjsjfosifjlsdfj
+2026-11-30T06:25:06.3044291+00:00 xUnit.net INFORMATION       Host: localhost
+2026-11-30T06:25:06.3044331+00:00 xUnit.net INFORMATION       
+2026-11-30T06:25:06.3050889+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-11-30T06:25:06.3060655+00:00 xUnit.net INFORMATION         C:\Users\vdnku\Documents\Tladi\Projects\E-Commerce_Order_Management_System\ECommerceManagementSystem.Tests\IntegrationTests\ProductApiTests.cs(35,0): at ECommerceManagementSystem.Tests.IntegrationTests.ProductApiTests.PostAndGetProduct_PersistInSqlServer()
+2026-11-30T06:25:06.3060784+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-11-30T06:25:06.3375281+00:00 xUnit.net INFORMATION   Finished:    ECommerceManagementSystem.Tests (ID = '6b9c36164bae7f3fddc59f8af858d738d301bc341ebd3f448de912ccf29e228e')
+2026-11-30T06:25:06.3428837+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-11-30T06:25:06.3477812+00:00 xUnit.net INFORMATION    ECommerceManagementSystem.Tests  Total: 1, Errors: 0, Failed: 1, Skipped: 0, Not Run: 0, Time: 31.066s
